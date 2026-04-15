@@ -1,0 +1,11 @@
+{
+  "name": "num1",
+  "version": "1.0.0",
+  "main": "index.html",
+  "scripts": {
+    "test": "project menu site animation"
+  },
+  "author": "mohammad javad asadian kalat",
+  "license": "ISC",
+  "description": ""
+}
